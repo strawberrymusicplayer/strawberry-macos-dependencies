@@ -27,8 +27,8 @@ env:
   cmake_version: '4.5.1'
   cmake_sha256sum: 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
 
-  ccache_version: '4.14.3'
-  ccache_sha256sum: '764dd2a8100ff83e6bbd7b9a1e2016cc401be34bee8a70ea99698186622c34d5'
+  ccache_version: '4.14.4'
+  ccache_sha256sum: 'de1429cbcd37d761c5b01153aa99f6f7df7b9a6796d0bd6661bea72782954c72'
 
   gmp_version: '6.3.0'
   gmp_sha256sum: 'a3c2b80201b89e68616f4ad30bc66aee4927c3ce50e33929ca819d5c43538898'
