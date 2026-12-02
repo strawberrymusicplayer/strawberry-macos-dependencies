@@ -72,8 +72,8 @@ env:
   proxy_libintl_version: '0.5'
   proxy_libintl_sha256sum: 'f7a1cbd7579baaf575c66f9d99fb6295e9b0684a28b095967cfda17857595303'
 
-  flex_version: '2.7.14'
-  flex_sha256sum: '54dac3d7ae3852a0eb863e28beb14d7e9125b53c830dd4d60b1e5b42c62d9acc'
+  flex_version: '2.7.15'
+  flex_sha256sum: '662a46fe197e40ce32b88ee562f06e407237b6c45c3b8650008c3d0326be3aa3'
 
   libtasn1_version: '4.21.0'
   libtasn1_sha256sum: '1d8a444a223cc5464240777346e125de51d8e6abf0b8bac742ac84609167dc87'
