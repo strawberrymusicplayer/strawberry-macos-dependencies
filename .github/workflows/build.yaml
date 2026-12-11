@@ -249,7 +249,7 @@ env:
   kdsingleapplication_version: '1.2.1'
   kdsingleapplication_sha256sum: 'e3254ce9dc5ecf6d61ef83264bc61d486a307f0e3c9ed1bb2176f068cdbcbe09'
 
-  macdeploytool_version: 'ce0f075298d580eb0e92d0ccdcb5300365dde732'
+  macdeploytool_version: '36948cd0157ab2ced187b95effadec5d74443f15'
 
   sparkle_version: '2.10.1'
   sparkle_sha256sum: '1a856d2a9edb8e628de88121d7be04cf0e2167f8641650b78fca00b14244cf27'
