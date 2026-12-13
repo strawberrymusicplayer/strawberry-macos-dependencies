@@ -125,8 +125,8 @@ env:
   gdk_pixbuf_version: '2.44.8'
   gdk_pixbuf_sha256sum: '919f529512961a12e81cd4b4b466a48c3933469e7f9a310c6513cd4fb252ba3c'
 
-  libsoup_version: '3.8.1'
-  libsoup_sha256sum: '5013dcef9136f6f861e6529fca578af50c1f52a39219027fb5aff652d1371a04'
+  libsoup_version: '3.8.2'
+  libsoup_sha256sum: '9e15633566bf262f052a7cd5b873538df83477b966ac5c7ca9705b2d0bad9570'
 
   glib_networking_version: '2.90.1'
   glib_networking_sha256sum: 'ea95636590098355a05e3027579dba1a9a950b05e456b2488ea03d82e4b6c18a'
