@@ -251,8 +251,8 @@ env:
 
   macdeploytool_version: '36948cd0157ab2ced187b95effadec5d74443f15'
 
-  sparkle_version: '2.10.1'
-  sparkle_sha256sum: '1a856d2a9edb8e628de88121d7be04cf0e2167f8641650b78fca00b14244cf27'
+  sparkle_version: '2.11.0'
+  sparkle_sha256sum: '34940e60a4f8a0b1c3bcbb8a6ecc15a0708b55d0b667e9a3bfc732df354bb89e'
 
   sparsehash_version: '2.0.4'
   sparsehash_sha256sum: '8cd1a95827dfd8270927894eb77f62b4087735cbede953884647f16c521c7e58'
