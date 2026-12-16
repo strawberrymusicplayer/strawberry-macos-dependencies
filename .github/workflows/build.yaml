@@ -2,9 +2,9 @@ name: Build
 on: push
 
 env:
-  ghcli_version: '2.107.0'
-  ghcli_amd64_sha256sum: 'fdaeb8bc75e2af94ef5beb57723c9d7521e546070479dffa370f98de95f006be'
-  ghcli_arm64_sha256sum: '91e143fc21df77ec3130b7e68711f71075dd6aae330296f25fc8819a2f574fbe'
+  ghcli_version: '2.108.0'
+  ghcli_amd64_sha256sum: '6cbee34b495083414c5d24539741b1cd0628ac96f8ee1007ca205f1a4a3f50c4'
+  ghcli_arm64_sha256sum: '1d64e18a3b08c9c22109179b4c7e71efee59851afdcf36a67f0dbedbb77dc509'
 
   pkgconf_version: '3.0.11'
   pkgconf_sha256sum: 'd2c8a0965d5b80dcc454cc999ad5edb8bfbc4d8e65cde7a6f19a5cb7ecaf3377'
