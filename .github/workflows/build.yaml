@@ -24,8 +24,8 @@ env:
   libtool_version: '2.6.2'
   libtool_sha256sum: '24adb3aa9ae035c70faba344af57d73215eb89281045af6c7ccd307751f8b0bf'
 
-  cmake_version: '4.5.1'
-  cmake_sha256sum: 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
+  cmake_version: '4.5.2'
+  cmake_sha256sum: '55d0cc30ab949dfa074a84cce5b90b45554ed035e032cd6470bc8dae09e86778'
 
   ccache_version: '4.14.4'
   ccache_sha256sum: 'de1429cbcd37d761c5b01153aa99f6f7df7b9a6796d0bd6661bea72782954c72'
