@@ -119,8 +119,8 @@ env:
 
   sqlite3_year: '2026'
 
-  glib_version: '2.91.0'
-  glib_sha256sum: 'f1bd54b70a58aabd408adf9bb48c5e9e2dfa7894c4c5be26ba508f088a704dcf'
+  glib_version: '2.91.1'
+  glib_sha256sum: '11f83dbfc3cad8844e0c00dff2fb011b98209a1289df337eae1b5e0afd68d145'
 
   gdk_pixbuf_version: '2.44.8'
   gdk_pixbuf_sha256sum: '919f529512961a12e81cd4b4b466a48c3933469e7f9a310c6513cd4fb252ba3c'
