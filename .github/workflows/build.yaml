@@ -179,8 +179,8 @@ env:
   musepack_version: '475'
   musepack_sha256sum: 'a4b1742f997f83e1056142d556a8c20845ba764b70365ff9ccf2e3f81c427b2b'
 
-  libopenmpt_version: '0.8.10'
-  libopenmpt_sha256sum: '976d259288c40cd285771f77d09eff3d02514511d5677ecfcfb53be5013317e2'
+  libopenmpt_version: '0.8.11'
+  libopenmpt_sha256sum: '8cb9e1952fa7dc362a31cce97a6c4586de22edf042de427121a8d4919d77e724'
 
   libgme_version: '0.6.6'
   libgme_sha256sum: 'e24407e28b0f9cff49fe725c9b5f71c0d6afd85176e907a3413188dc8dc142b7'
