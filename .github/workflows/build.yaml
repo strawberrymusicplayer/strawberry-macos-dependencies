@@ -225,8 +225,8 @@ env:
 
   gstreamer_plugins_rs_version: '0.15.4'
 
-  libplist_version: '2.9.0'
-  libplist_sha256sum: '4319a1c0941d8f6613246d107943a153b54cc0cfc55ae40ab735a1fe253b915e'
+  libplist_version: '2.9.1'
+  libplist_sha256sum: '6ce6f44bcf2127399c3613ecdb79691f3ec71692ce8e8938f1bee9420b8bd355'
 
   libmtp_version: '1.1.23'
   libmtp_sha256sum: '74a2b6e8cb4a0304e95b995496ea3ac644c29371649b892b856e22f12a0bdeed'
