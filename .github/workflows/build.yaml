@@ -6,8 +6,8 @@ env:
   ghcli_amd64_sha256sum: '6cbee34b495083414c5d24539741b1cd0628ac96f8ee1007ca205f1a4a3f50c4'
   ghcli_arm64_sha256sum: '1d64e18a3b08c9c22109179b4c7e71efee59851afdcf36a67f0dbedbb77dc509'
 
-  pkgconf_version: '3.0.11'
-  pkgconf_sha256sum: 'd2c8a0965d5b80dcc454cc999ad5edb8bfbc4d8e65cde7a6f19a5cb7ecaf3377'
+  pkgconf_version: '3.0.12'
+  pkgconf_sha256sum: 'fb6ec2f65da3a58e855fecea88cf7ec337bb5eab190fb6c367758740aba89308'
 
   m4_version: '1.4.21'
   m4_sha256sum: '38ae59f7a30bf9c108193cc5c25fbb06014f21e230c7ede2eff614f7b7c37ed8'
